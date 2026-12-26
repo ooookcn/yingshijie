@@ -60,5 +60,5 @@ dependencies {
     implementation(libs.media3.ui)
     // 红果使用 Coil 2（coil.compose），AVBox 主工程使用 Coil 3（coil3.compose），两者包名不同可共存。
     implementation("io.coil-kt:coil-compose:2.7.0")
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
 }
