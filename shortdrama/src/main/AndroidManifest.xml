@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        红果短剧功能组件。以 library 形式并入同一 APK：
+        - 不声明 application name，由主 app (.base.App) 接管，App 继承 HongguoApplication。
+        - 不声明 LAUNCHER intent-filter，避免与主 app 产生双启动入口；短剧入口由主 app 内部启动 MainActivity。
+        - 权限统一由主 app manifest 声明。
+    -->
+    <application>
+        <provider
+            android:name=".UpdateFileProvider"
+            android:authorities="${applicationId}.updates.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/update_paths" />
+        </provider>
+        <activity
+            android:name=".OfficialLoginActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:process=":official_login"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"
+            android:exported="false"
+            android:supportsPictureInPicture="true"
+            android:theme="@style/Theme.Hongguo.PhoneLaunch"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.hongguo.tv.TvActivity"
+            android:banner="@drawable/tv_banner"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation"
+            android:exported="false"
+            android:theme="@style/Theme.Hongguo.Television"
+            android:windowSoftInputMode="adjustResize" />
+        <service
+            android:name=".BackgroundPlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+        <service
+            android:name=".OfflineDownloadService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>
