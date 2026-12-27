@@ -1,7 +1,7 @@
 # 影视界 · yingshijie
 
 <p align="center">
-  <img src="images/avbox.svg" width="96" alt="影视界图标" />
+  <img src="images/ysj-icon.png" width="120" alt="影视界图标" />
 </p>
 
 <p align="center"><b>液态玻璃 · Material You 动态取色 · Compose 全触控重写</b><br><sub>以 AVBox 为内核底座、专为手机与折叠屏重新设计的影音播放器</sub></p>
