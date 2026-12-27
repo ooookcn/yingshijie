@@ -22,6 +22,12 @@
 
 ---
 
+
+## 界面预览
+
+<p align="center"><img src="screenshots/yingshijie-season3.webp" alt="影视界 · 第三季 界面预览" width="92%" /></p>
+
+
 ## 界面实拍
 
 <table>
